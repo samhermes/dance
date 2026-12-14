@@ -1,0 +1,34 @@
+{
+  "name": "dance",
+  "version": "0.0.1",
+  "description": "Apply animation to page elements on scroll.",
+  "keywords": [
+    "scroll",
+    "animation"
+  ],
+  "homepage": "https://github.com/samhermes/dance#readme",
+  "bugs": {
+    "url": "https://github.com/samhermes/dance/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samhermes/dance.git"
+  },
+  "author": "Sam Hermes",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/dance.js",
+      "require": "./dist/dance.umd.cjs"
+    }
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
